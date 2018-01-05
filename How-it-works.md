@@ -3,7 +3,7 @@ Payout twice a day on first block hit after 11AM and 11PM Romania time, minimum 
 Instant payout over 150 Burst.
 Pool fee is 2%
 Transaction fee is 0.5% (or minimum 1 burst as required by the network)
-Block split ratio 80-20 (80% current round, 20% history)
+Block split ratio 80-20 (80% current round, 20% history) (see [https://github.com/BurstRO/pool.burstcoin.ro/wiki/How-reward-is-split](How reward is split))
 
 # Deadline limit
 3 month Deadline limit ( 7889231 ), that should be ok for every miner.
