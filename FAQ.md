@@ -9,5 +9,5 @@ Total Shares = The number of shares accumulated since we last won a block
 Rounds = The number blocks passed since we last won a block
 P.Burst = Pending Burst. The amount of Burst earned since last payout.
 
-## My P.Burst has not changed for a long time. It it broken?
+## My P.Burst has not changed for a long time. Is it broken?
 This can really depend on how much space you dedicate to your mining. If you have a relatively low amount, say less than 10TB, your rate of income is going to be fairly small compared to the larger miners. You also need to understand how the Burst is distributed when we do win the block. See: [How reward is split](https://github.com/BurstRO/pool.burstcoin.ro/wiki/How-reward-is-split)
