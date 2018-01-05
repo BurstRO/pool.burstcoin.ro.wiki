@@ -4,9 +4,10 @@ When the pool wins the block, the Burst reward is split according to the current
 # In depth
 Miners in the pool earn Burst when the pool wins a block.
 The block reward(payment for the block) is split **80%/20%** between current and historic shares.
+
 **Current** shares are calculated based on the best deadline that each miner reported to the pool for the **current block**.
 
-**Historic Shares** are calculated in the exact same way, so the pool tracks all deadlines for all historic blocks.
+**Historic Shares** are calculated in the exact same way, so the pool tracks all deadlines for all **historic blocks**.
 
 If the pool does not win a block on the current round then the current share of Burst will be zero for each miner.
 The historic share will be recorded to include the new deadline of each miner.
