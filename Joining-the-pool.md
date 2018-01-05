@@ -39,4 +39,4 @@ In your wallet, you should see a transaction which look something like this:
 
 But the **Conf.** column will probably be "**/**" for a while. After a few blocks have passed, the "**/**" will change to a number, and then you're all set.
 
-Welcome to the pool!
+## Welcome to the pool!
