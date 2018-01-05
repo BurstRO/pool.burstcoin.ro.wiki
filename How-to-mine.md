@@ -45,7 +45,7 @@ This will prevent any overlaps between the plotfiles.
 
 **Example: disjoint plot files**
 
-This example illustrates one possible strategy for more easily managing plot files will less regular sizes. This uses the fact that "gaps" between plots are fine.
+This example illustrates one possible strategy for more easily managing plot files with less regular sizes. This uses the fact that "gaps" between plots are fine.
 Suppose you have 500GB hard disks. As we all know you cannot actually fit 500GB into them because of the way the sizes are calculated. So what we can do is omit the -n from the command, which allows XPlotter to use all of the available space on the disk (which we know is less than 2000000, actually something like 1773834). We *could* set the next -sn to be continuous, but if we do a 2000000 increment as we did in the previous example, it becomes much easier to manage:
 ```
 Plot file #1: XPlotter_avx 16534876576354187354 -sn 0 -t 8 -p D:\plots
