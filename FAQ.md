@@ -10,3 +10,6 @@ If you have a brand new account, you will be able to use our faucet to get 1 fre
 
 ## My P.Burst has not changed for a long time. Is it broken?
 This can really depend on how much space you dedicate to your mining. If you have a relatively low amount, say less than 10TB, your rate of income is going to be fairly small compared to the larger miners. You also need to understand how the Burst is distributed when we do win the block. See: [How reward is split](https://github.com/BurstRO/pool.burstcoin.ro/wiki/How-reward-is-split)
+
+## My P.Burst is [---] ! What does this mean?
+This just means that you have not yet earned any Burst. Keep mining, it will come!
