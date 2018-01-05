@@ -1,2 +1,11 @@
-Welcome to the pool.burstcoin.ro wiki!
-Anyone is welcomed to write content - after review it we will approve it and reward the producer.
+# Welcome to the pool.burstcoin.ro wiki!
+Thank you for choosing us for your pool! You will find that we are a very active community on [Discord](https://discord.gg/aKbdwJ9) with many people chatting and helping each other 24/7! You are certain to be made to feel welcome!
+
+## About the pool
+The pool is DDOS protected by Cloudflare, so we can be even more confident of our up-time. Furthermore, our pool owner and administrator, Shadow, is very active in [Discord](https://discord.gg/aKbdwJ9) so in the event of any problem, there is always someone on hand to assist.
+
+## Pool tools
+* Main pool page: [http://pool.burstcoin.ro/](http://pool.burstcoin.ro/)
+* Explorer: [http://explore.burstcoin.ro/](http://explore.burstcoin.ro/)
+* Winners: [http://explore.burstcoin.ro/winners](http://explore.burstcoin.ro/winners)
+* Wallet: [https://wallet.burstcoin.ro](https://wallet.burstcoin.ro)
