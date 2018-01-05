@@ -1,1 +1,0 @@
-How reward is splited
