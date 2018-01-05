@@ -217,6 +217,7 @@ Here care must be taken to ensure that the URLs are correct (**http://pool.burst
 Once this is configured, you can start the miner.
 
 You should check that the submission URL and mininginfo URL are correct, and that it has found your plot files:
+
 ![https://i.imgur.com/wkKl1O5.png](https://i.imgur.com/wkKl1O5.png)
 
 When you get new blocks and the miner mines them, you should check for some text like this:
