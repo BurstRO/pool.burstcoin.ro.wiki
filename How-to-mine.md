@@ -61,7 +61,7 @@ Now that we have some plots, we need to begin mining!
 [https://github.com/Blagodarenko/miner-burst](https://github.com/Blagodarenko/miner-burst)
 
 ### Configuring the miner to mine for the pool
-Even though our account has the reward recipient set for the pool, we need to make sure that the miner is sending the deadlines to the correct place, and is also able to find the plotfiles.
+Even though our account has the reward recipient set for the pool, we need to make sure that the miner is sending the deadlines to the correct place, and is also able to find the plot files.
 
 Here is an example of what the **miner.conf** file should look like:
 ```
@@ -100,7 +100,7 @@ Here is an example of what the **miner.conf** file should look like:
 ```
 Pay attention to the hostnames (pool.burstcoin.ro) and ports (8080), and also note that your Windows paths require double \\ (\ is an escape character). 
 
-Once this is configures, you can start the miner.
+Once this is configured, you can start the miner.
 
 You should see the correct pool address in light blue, and also a listing of the plot file directories:
 ![https://i.imgur.com/MJlUAeD.png](https://i.imgur.com/MJlUAeD.png)
@@ -113,3 +113,117 @@ Blue means it has sent the deadline to the pool.
 Light green means that the deadline has been confirmed by the pool.
 
 If you see all of these things, you have successfully set up Blago Miner!
+
+# Using CreepMiner
+[https://github.com/Creepsky/creepMiner](https://github.com/Creepsky/creepMiner)
+
+### Configuring the miner to mine for the pool
+Even though our account has the reward recipient set for the pool, we need to make sure that the miner is sending the deadlines to the correct place, and is also able to find the plot files.
+
+Here is an example of what the **mining.conf** file should look like:
+```
+{
+    "logging" : {
+        "config" : "information",
+        "general" : "information",
+        "logfile" : false,
+        "miner" : "information",
+        "nonceSubmitter" : "information",
+        "output" : {
+            "dirDone" : true,
+            "lastWinner" : true,
+            "nonceConfirmed" : true,
+            "nonceFound" : true,
+            "nonceFoundTooHigh" : false,
+            "nonceSent" : true,
+            "plotDone" : false
+        },
+        "outputType" : "terminal",
+        "path" : "",
+        "plotReader" : "information",
+        "plotVerifier" : "information",
+        "progressBar" : {
+            "fancy" : true,
+            "steady" : true
+        },
+        "server" : "fatal",
+        "session" : "error",
+        "socket" : "off",
+        "useColors" : true,
+        "wallet" : "fatal"
+    },
+    "mining" : {
+        "benchmark" : {
+            "active" : false,
+            "interval" : 60
+        },
+        "bufferChunkCount" : 8,
+        "cpuInstructionSet" : "SSE2",
+        "getMiningInfoInterval" : 3,
+        "gpuDevice" : 0,
+        "gpuPlatform" : 0,
+        "intensity" : 1,
+        "maxBufferSizeMB" : 0,
+        "maxPlotReaders" : 0,
+        "passphrase" : {
+            "algorithm" : "aes-256-cbc",
+            "decrypted" : "",
+            "deleteKey" : false,
+            "encrypted" : "",
+            "iterations" : 1000,
+            "key" : "",
+            "salt" : ""
+        },
+        "plots" : [
+            "D:\\plots",
+            "P:\\plots",
+            "F:\\plots"
+        ],
+        "processorType" : "CPU",
+        "rescanEveryBlock" : true,
+        "submissionMaxRetry" : 300,
+        "targetDeadline" : "3m 0d 00:00:00",
+        "timeout" : 3,
+        "urls" : {
+            "miningInfo" : "http://pool.burstcoin.ro:8080",
+            "submission" : "http://pool.burstcoin.ro:8080",
+            "wallet" : "https://wallet.burstcoin.ro"
+        },
+        "useInsecurePlotfiles" : false,
+        "wakeUpTime" : 60,
+        "walletRequestRetryWaitTime" : 3,
+        "walletRequestTries" : 5
+    },
+    "webserver" : {
+        "activeConnections" : 8,
+        "calculateEveryDeadline" : false,
+        "connectionQueue" : 64,
+        "credentials" : {
+            "pass" : "",
+            "user" : ""
+        },
+        "cumulatePlotsizes" : true,
+        "forwardMinerNames" : true,
+        "forwardUrls" : [
+
+        ],
+        "start" : true,
+        "url" : "http://localhost:8080"
+    }
+}
+```
+Here care must be taken to ensure that the URLs are correct (**http://pool.burstcoin.ro:8080**) for **miningInfo** and **submission**, and also note that your Windows paths require double \\ (\ is an escape character).
+
+Once this is configured, you can start the miner.
+
+You should check that the submission URL and mininginfo URL are correct, and that it has found your plot files:
+![https://i.imgur.com/wkKl1O5.png](https://i.imgur.com/wkKl1O5.png)
+
+When you get new blocks and the miner mines them, you should check for some text like this:
+![https://i.imgur.com/QfXipTn.png](https://i.imgur.com/QfXipTn.png)
+
+Here the grey means the miner has found a deadline.
+Dark green means it has sent the deadline to the pool.
+Light green means that the deadline has been confirmed by the pool.
+
+If you see all of these things, you have successfully set up CreepMiner!
