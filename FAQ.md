@@ -6,9 +6,7 @@ Our faucet only works for brand new accounts. If you have made transactions, you
 
 ## How much can I earn with xxx TB plotted?
 There is a fair amount of luck involved, and obviously increasing your plot size had a direct effect on your income.
-You can use the [Calculator](http://explore.burstcoin.ro/calculators) to get a good projection of your earnings.
-
-"**Base Target**" value can be seen on each block in your miner:
+You can use the [Calculator](http://explore.burstcoin.ro/calculators) to get a good projection of your earnings. The **Base Target** value will be populated from the latest block, as can be seen on each block in your miner:
 
 ![https://i.imgur.com/vJnxlsb.png](https://i.imgur.com/vJnxlsb.png)
 
