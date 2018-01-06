@@ -1,5 +1,5 @@
 # Payments
-* Payout twice a day on first block hit after 11AM and 11PM Romania time, minimum 50 Burst.
+* Payout four times per day, on first block hit after 7AM 11AM 5PM 11PM Romania time, minimum 50 Burst.
 * Instant payout over 150 Burst.
 * Pool fee is 2%
 * Transaction fee is 0.5% (or minimum 1 burst as required by the network)
