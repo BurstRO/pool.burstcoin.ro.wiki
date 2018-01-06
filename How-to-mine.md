@@ -16,7 +16,7 @@ In order to associate the plot files with your Burst account, you will need to o
 You can also go to [http://explore.burstcoin.ro/](http://explore.burstcoin.ro/) and search for your BURST-XXXX-XXXX-XXXX-XXXXX address, or even go directly to http://explore.burstcoin.ro/address/BURST-XXXX-XXXX-XXXX-XXXXX
 
 ## Nonces
-Each plot file consists of many "nonces". Each nonce is 262144 bytes long. By multiplying this with the number of nonces you get the plot file size. Or, if you know what size you wish the file to be you can divide that by this, to get the number of nonces. What nonces actually are is beyond the scope if this guide, however it is important that no two files contain the same nonces. This is very wasteful.
+Each plot file consists of many "nonces". Each nonce is 262144 bytes long. By multiplying this with the number of nonces you get the plot file size. Or, if you know what size you wish the file to be you can divide that by this, to get the number of nonces. What nonces actually are is beyond the scope if this guide (See: [Technical and Reference Documents](https://github.com/BurstRO/pool.burstcoin.ro/wiki/Technical-and-Reference-Documents) for more information), however it is important that no two files contain the same nonces. This is very wasteful.
 
 ## Using XPlotter
 [https://github.com/Blagodarenko/XPlotter](https://github.com/Blagodarenko/XPlotter)
