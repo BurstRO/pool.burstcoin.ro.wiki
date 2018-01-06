@@ -1,0 +1,2 @@
+# Mining and Block Forging
+[http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf](http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf)
