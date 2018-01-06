@@ -1,4 +1,6 @@
 # Mining and Block Forging
+[https://en.wikipedia.org/wiki/Burstcoin](https://en.wikipedia.org/wiki/Burstcoin)
+
 [http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf](http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf)
 
 # Dymaxion
