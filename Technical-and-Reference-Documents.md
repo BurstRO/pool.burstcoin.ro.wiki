@@ -5,3 +5,5 @@
 
 # Dymaxion
 [https://www.burst-coin.org/wp-content/uploads/2017/07/The-Burst-Dymaxion-1.00.pdf](https://www.burst-coin.org/wp-content/uploads/2017/07/The-Burst-Dymaxion-1.00.pdf)
+
+[https://www.burstcoin.ist/2017/12/27/the-dymaxion-explained-in-laymans-terms/](https://www.burstcoin.ist/2017/12/27/the-dymaxion-explained-in-laymans-terms/)
