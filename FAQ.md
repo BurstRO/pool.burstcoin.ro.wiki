@@ -1,6 +1,9 @@
 ## I have no Burst, how can I join the pool?
 If you have a brand new account, you will be able to use our faucet to get 1 free Burst. See: [Joining the pool](https://github.com/BurstRO/pool.burstcoin.ro/wiki/Joining-the-pool)
 
+## I already used 1 Burst to set my account name. What can I do?
+Our faucet only works for brand new accounts. If you have made transactions, you will not get free Burst this way. There two options: Ask nicely in [Discord](https://discord.gg/aKbdwJ9) (many people have been helped this way) or try to find another faucet which doesn't have this restriction.
+
 ## What do the numbers mean like Shares and P.Burst in the historical section?
 ![https://i.imgur.com/hvJK3dz.png](https://i.imgur.com/hvJK3dz.png)
 * Best Deadline = The best (shortest) deadline since we last won a block
