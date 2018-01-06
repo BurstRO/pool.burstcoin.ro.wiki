@@ -8,6 +8,14 @@ Our faucet only works for brand new accounts. If you have made transactions, you
 There is a fair amount of luck involved, and obviously increasing your plot size had a direct effect on your income.
 You can use the [Calculator](http://explore.burstcoin.ro/calculators) to get a good projection of your earnings.
 
+"**Base Target**" value can be seen on each block in your miner:
+
+![https://i.imgur.com/vJnxlsb.png](https://i.imgur.com/vJnxlsb.png)
+
+and on the pool page [http://pool.burstcoin.ro/](http://pool.burstcoin.ro/)
+
+![https://i.imgur.com/6zEAxRj.png](https://i.imgur.com/6zEAxRj.png)
+
 ## What do the numbers mean like Shares and P.Burst in the historical section?
 ![https://i.imgur.com/hvJK3dz.png](https://i.imgur.com/hvJK3dz.png)
 * Best Deadline = The best (shortest) deadline since we last won a block
