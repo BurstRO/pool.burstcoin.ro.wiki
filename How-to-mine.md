@@ -20,6 +20,7 @@ Each plot file consists of many "nonces". Each nonce is 262144 bytes long. By mu
 
 ## Using XPlotter
 [https://github.com/Blagodarenko/XPlotter](https://github.com/Blagodarenko/XPlotter)
+
 XPlotter is a Windows command line application which generates fully optimised (efficiently read) plot files. Unlike GPU mining, XPlotter uses your CPU to calculate the nonces, which are then written to the plot file.
 
 > Because the resulting cryptographic hashes are calculated using your individual account id's, they're unique per account.
