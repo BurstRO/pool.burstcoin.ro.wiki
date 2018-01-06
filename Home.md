@@ -8,4 +8,5 @@ The pool is DDOS protected by Cloudflare, so we can be even more confident of ou
 * Main pool page: [http://pool.burstcoin.ro/](http://pool.burstcoin.ro/)
 * Explorer: [http://explore.burstcoin.ro/](http://explore.burstcoin.ro/)
 * Winners: [http://explore.burstcoin.ro/winners](http://explore.burstcoin.ro/winners)
+* Calculators: [http://explore.burstcoin.ro/calculators](http://explore.burstcoin.ro/calculators)
 * Wallet: [https://wallet.burstcoin.ro](https://wallet.burstcoin.ro)
