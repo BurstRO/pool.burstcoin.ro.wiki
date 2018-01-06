@@ -4,6 +4,10 @@ If you have a brand new account, you will be able to use our faucet to get 1 fre
 ## I already used 1 Burst to set my account name. What can I do?
 Our faucet only works for brand new accounts. If you have made transactions, you will not get free Burst this way. There two options: Ask nicely in [Discord](https://discord.gg/aKbdwJ9) (many people have been helped this way) or try to find another faucet which doesn't have this restriction.
 
+## How much can I earn with xxx TB plotted?
+There is a fair amount of luck involved, and obviously increasing your plot size had a direct effect on your income.
+You can use the [Calculator](http://explore.burstcoin.ro/calculators) to get a good projection of your earnings.
+
 ## What do the numbers mean like Shares and P.Burst in the historical section?
 ![https://i.imgur.com/hvJK3dz.png](https://i.imgur.com/hvJK3dz.png)
 * Best Deadline = The best (shortest) deadline since we last won a block
