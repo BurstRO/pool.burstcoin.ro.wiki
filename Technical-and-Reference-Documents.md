@@ -1,6 +1,11 @@
 # Mining and Block Forging
 [http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf](http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf)
 
+# Reed-Solomon Addresses
+[https://burstwiki.org/wiki/RS_Address_Format](https://burstwiki.org/wiki/RS_Address_Format)
+
+[https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction](https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction)
+
 # Dymaxion
 [https://www.burst-coin.org/wp-content/uploads/2017/07/The-Burst-Dymaxion-1.00.pdf](https://www.burst-coin.org/wp-content/uploads/2017/07/The-Burst-Dymaxion-1.00.pdf)
 
