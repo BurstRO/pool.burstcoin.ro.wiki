@@ -1,9 +1,12 @@
 # Mining and Block Forging
-[https://en.wikipedia.org/wiki/Burstcoin](https://en.wikipedia.org/wiki/Burstcoin)
-
 [http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf](http://files.getburst.net/Burstcoin-technical-information-about-mining-and-blockforging.pdf)
 
 # Dymaxion
 [https://www.burst-coin.org/wp-content/uploads/2017/07/The-Burst-Dymaxion-1.00.pdf](https://www.burst-coin.org/wp-content/uploads/2017/07/The-Burst-Dymaxion-1.00.pdf)
 
 [https://www.burstcoin.ist/2017/12/27/the-dymaxion-explained-in-laymans-terms/](https://www.burstcoin.ist/2017/12/27/the-dymaxion-explained-in-laymans-terms/)
+
+# Other wiki links
+[https://en.wikipedia.org/wiki/Burstcoin](https://en.wikipedia.org/wiki/Burstcoin)
+
+[https://burstwiki.org/wiki/Main_Page](https://burstwiki.org/wiki/Main_Page)
