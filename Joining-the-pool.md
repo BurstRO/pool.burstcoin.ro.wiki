@@ -29,7 +29,7 @@ Now that you have at least one Burst in your account, you have the ability to jo
 
 > Note: this can be done on any wallet, even your own local one (if you have it running). For example, [http://localhost:8080/rewardassignment.html](http://localhost:8080/rewardassignment.html) will work just as well.
 
-Now you need to fill in the Burst address of the pool into the "Reward recipient:" field (already filled in if you are using our pool's wallet) and enter your passphrase into the "Your secret passphrase:" field. Then click submit.
+Now you need to fill in the Burst address of the pool (BURST-GG4B-34Y9-ZXGV-FNTNJ) into the "Reward recipient:" field (already filled in if you are using our pool's wallet) and enter your passphrase into the "Your secret passphrase:" field. Then click submit.
 
 What this is doing is using our pool's wallet (or whichever you went to) to send an instruction to the blockchain that any time you win a block, the reward will go to the pool instead. It will take a few minutes for the transaction in the blockchain to be confirmed.
 
