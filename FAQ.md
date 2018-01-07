@@ -27,6 +27,13 @@ This can really depend on how much space you dedicate to your mining. If you hav
 ## My P.Burst is [---] ! What does this mean?
 This just means that you have not yet earned any Burst. Keep mining, it will come!
 
+## I got an error about Fast block or corrupted file. Do I need to re-plot?
+This type of error:
+
+![https://i.imgur.com/i2f6w5O.png](https://i.imgur.com/i2f6w5O.png)
+
+Is most commonly due to a "Fast Block", or more specifically, you submitted a deadline just at the moment where there is a new block, and so it doesn't match. If this happens rarely, it is likely that it is not a corrupt file problem.
+
 ## This pool is 80-20 split. Doesn't this hurt the small miners?
 In the past, many miners asked, "I solved a block , why I didn't get anything except some pending?". This was a question which seemed to be asked every 10 blocks with 50-50.
 
