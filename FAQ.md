@@ -48,3 +48,9 @@ But the best was on 80-20, where small miners (10-30TB) also get some instant pa
 We also tested 90-10 with very bad results.
 
 So the final setting that we decided to stay on for now is 80-20 which is good for all, and helps to keep the pool on 2nd place on the world, with the best payments from all pools, for all miners.
+
+## I'm getting an error saying the passphrase doesn't match reward recipient in my miner. What's wrong?
+
+![https://i.imgur.com/xpAdv5l.png](https://i.imgur.com/xpAdv5l.png)
+
+This usually happens when you have recently switched pools and setting the reward recipient has not yet been fully confirmed by the block chain. You just need to wait a little bit longer for this to happen. (10-15 minutes)
