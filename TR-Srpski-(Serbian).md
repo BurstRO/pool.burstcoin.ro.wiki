@@ -10,4 +10,4 @@
 
 [Pridružuvanje pool-u](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Pridružuvanje-pool-u)
 
-[Tehnička dokumentacija](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Technical-and-Reference-Documents_srb)
+[Tehnička dokumentacija](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Tehnička-dokumentacija)
