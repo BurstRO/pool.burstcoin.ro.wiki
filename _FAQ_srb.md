@@ -23,7 +23,7 @@ kao i na stranici pool-a [http://pool.burstcoin.ro/](http://pool.burstcoin.ro/)
 
 ## P.Burst se nije promenio duži vremenski period. Da li nešto nije u redu?
 Ovo uglavnom zavisi od kapaciteta sa kojim rudarite. Ako imate relativno mali kapacitet, recimo ispod 10TB, Vaša zarada će biti relativno mala u porđenju sa većim rudarima. Takođe potrebno je da razumete kako se Burst raspoređuje kada pool reši blok.
-Pogledajte: [Kako se deli nagrada](https://github.com/BurstRO/pool.burstcoin.ro/wiki/How-reward-is-split_srb)
+Pogledajte: [Kako se deli nagrada](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-reward-is-split_srb)
 
 
 ## P.Burst je [---] ! Šta to znači?
