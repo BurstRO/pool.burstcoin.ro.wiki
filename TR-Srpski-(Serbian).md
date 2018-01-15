@@ -1,4 +1,4 @@
-[Početna](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Home_srb)
+[Početna](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Po%C4%8Detna)
 
 [FAQ](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_FAQ_srb)
 
