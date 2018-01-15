@@ -1,6 +1,6 @@
 [Početna](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Po%C4%8Detna)
 
-[FAQ](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_FAQ_srb)
+[FAQ](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_FAQ)
 
 [Kako radi](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-it-works_srb)
 
