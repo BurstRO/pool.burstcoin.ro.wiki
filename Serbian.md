@@ -7,3 +7,5 @@ Serbian Translation
 [Kako radi](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-it-works_srb)
 
 [Kako se nagrada deli](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-reward-is-split_srb)
+
+[Kako rudariti](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-to-mine_srb)
