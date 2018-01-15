@@ -16,7 +16,7 @@ Kako bi plotove povezali sa vašim nalogom, potrebno je da obezbedite numeričku
 Takođe moćete posetiti [http://explore.burstcoin.ro/](http://explore.burstcoin.ro/) i uraditi pretragu vaše adrese u obliku BURST-XXXX-XXXX-XXXX-XXXXX, ili otići direktno http://explore.burstcoin.ro/address/BURST-XXXX-XXXX-XXXX-XXXXX
 
 ## Nonces
-Svaki plot fajl se sastoji od mnogo delova koji se nazivaju "Nonce". Svaki "Nonce" je veličine 262144. Množeći ovu veličinu sa brojem "nonce" u jednom plot fajlu dobija se veličina plot fajla ili ako već znate koju veličinu plot fajla želite, možete veličinu fajla podeliti sa 262144 i dobiti broj "nonce". Pitanje šta je tačno "Nonce" prelazi okvire ovog kratkog upustva ali za više informacija možete posetiti sledeći link [Tehnička dokumentacija](https://github.com/BurstRO/pool.burstcoin.ro/wiki/Technical-and-Reference-Documents_srb).
+Svaki plot fajl se sastoji od mnogo delova koji se nazivaju "Nonce". Svaki "Nonce" je veličine 262144. Množeći ovu veličinu sa brojem "nonce" u jednom plot fajlu dobija se veličina plot fajla ili ako već znate koju veličinu plot fajla želite, možete veličinu fajla podeliti sa 262144 i dobiti broj "nonce". Pitanje šta je tačno "Nonce" prelazi okvire ovog kratkog upustva ali za više informacija možete posetiti sledeći link [Tehnička dokumentacija](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Tehnička-dokumentacija).
 Međutim jako je bitno znati da dva različita vajla ne smeju da imaju isti "nonce" u sebi.
 
 ## Upotreba XPlotter-a
