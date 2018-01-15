@@ -6,7 +6,7 @@
 
 [Kako se nagrada deli](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Kako-se-nagrada-deli)
 
-[Kako rudariti](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-to-mine_srb)
+[Kako rudariti](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Kako-rudariti)
 
 [Pridružuvanje pool-u](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Joining-the-pool_srb)
 
