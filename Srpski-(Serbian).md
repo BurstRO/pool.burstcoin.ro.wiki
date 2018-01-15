@@ -1,4 +1,4 @@
-Serbian Translation
+Srpski Translation
 
 [Početna](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Home_srb)
 
@@ -11,3 +11,5 @@ Serbian Translation
 [Kako rudariti](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-to-mine_srb)
 
 [Pridružuvanje pool-u](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Joining-the-pool_srb)
+
+[Tehnička dokumentacija](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Technical-and-Reference-Documents_srb)
