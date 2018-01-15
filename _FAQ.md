@@ -1,5 +1,5 @@
 ## Nemam Burst, kako da se priključim pool-u?
-Ako posedujete nov nalog, možete upotrebiti naš "faucet" kako bi dobili 1 Burst. Pogledajte: [Kako se priključiti pool-u](https://github.com/BurstRO/pool.burstcoin.ro/wiki/Joining-the-pool_srb)
+Ako posedujete nov nalog, možete upotrebiti naš "faucet" kako bi dobili 1 Burst. Pogledajte: [Kako se priključiti pool-u](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Pridru%C5%BEuvanje-pool-u)
 
 ## Već sam upotrebio 1 Burst da podesim ime. Šta sada da radim?
 Naš "faucet" radi samo sa novim nalogom. Ako ste več uradili transakciju nećet moći da dobijete Burst na ovaj način. Postoje dve opcije: Možete zamoliti za pomoć na našem kanalu [Discord](https://discord.gg/aKbdwJ9) (Mnogi su dobili pomoć na ovaj način) ili potražiti drugi "faucet" koji nema ograničenje za nov nalog.
