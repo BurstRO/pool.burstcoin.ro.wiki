@@ -4,7 +4,7 @@
 
 [Kako radi](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Kako-radi)
 
-[Kako se nagrada deli](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Kako se nagrada deli)
+[Kako se nagrada deli](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_Kako-se-nagrada-deli)
 
 [Kako rudariti](https://github.com/BurstRO/pool.burstcoin.ro/wiki/_How-to-mine_srb)
 
