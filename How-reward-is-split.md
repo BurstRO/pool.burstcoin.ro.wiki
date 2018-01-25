@@ -36,8 +36,8 @@ So for the winning block, the amount allocated to the miners who submitted a dea
 This **631.5** is distributed proportionally to the deadlines submitted for this block.
 
 The remaining **631.5** (1263-6315) Burst are handled in the same way. The distribution is proportional to the deadline for each miner for the historic blocks. **These are the historic shares**. The 50-50 split continues for each historic block, until all remaining Burst has been allocated.
-1. 631.5*50%=**315.75** -> distributed according to shares, leaving 315.75 for the next block (631.5-157.875)
-2. 315.75*50%=**157.875** -> distributed according to shares, leaving 157.875 for the next block (315.75-157.875)
+1. 631.5*50%=**315.75** -> distributed according to shares, leaving 315.75 for the next block
+2. 315.75*50%=**157.875** -> distributed according to shares, leaving 157.875 for the next block
 3. 157.875*50%=**78.9375** .... and so on until all Burst is allocated.
 
 Really, after 10 history blocks, the allocation is very small, and hardly worth considering.
