@@ -3,7 +3,7 @@ When the pool wins the block, the Burst reward is split according to the current
 
 # In depth
 Miners in the pool earn Burst when the pool wins a block.
-The block reward(payment for the block) is split **80%/20%** between current and historic shares.
+The block reward(payment for the block) is split **50%/50%** between current and historic shares.
 
 **Current** shares are calculated based on the best deadline that each miner reported to the pool for the **current block**.
 
@@ -16,28 +16,30 @@ If the pool wins a block, miners earn their current share + the historic share.
 
 # Example:
 Here is a small extract from the log, showing distribution of Burst.
-This block had a total reward of **1220** and fee of **5**
+This block had a total reward of **1220** and fee of **43**
 
 ```
-14:35:02 Last Block: 444114 We Won - Won By: BURST-NA6S-8RZX-7H9J-36KPX
-Payment Block#444114 allocated fund = 980.00
-Payment Block#444113 allocated fund = 196.00
-Payment Block#444112 allocated fund = 39.20
-Payment Block#444111 allocated fund = 7.84
-Payment Block#444110 allocated fund = 1.57
-Payment Block#444109 allocated fund = 0.31
-Payment Block#444108 allocated fund = 0.06
-Payment Block#444107 allocated fund = 0.01
+Payment Block#451423 allocated fund = 631.5
+Payment Block#451422 allocated fund = 315.75
+Payment Block#451421 allocated fund = 157.87
+Payment Block#451420 allocated fund = 78.93
+Payment Block#451419 allocated fund = 39.46
+Payment Block#451418 allocated fund = 19.73
+Payment Block#451417 allocated fund = 9.86
+Payment Block#451416 allocated fund = 4.93
+Payment Block#451415 allocated fund = 2.46
+Payment Block#451414 allocated fund = 1.23
+Payment Block#451413 allocated fund = 0.61
 ```
 
-So for the winning block, the amount allocated to the miners who submitted a deadline for it, is **1225*80% = 980**.
-This **980** is distributed proportionally to the deadlines submitted for this block.
+So for the winning block, the amount allocated to the miners who submitted a deadline for it, is **1263*50% = 631.5**.
+This **631.5** is distributed proportionally to the deadlines submitted for this block.
 
-The remaining **245** (1225-980) Burst are handled in the same way. The distribution is proportional to the deadline for each miner for the historic blocks. **These are the historic shares**. The 80-20 split continues for each historic block, until all remaining Burst has been allocated.
-1. 245*80%=**196** -> distributed according to shares, leaving 49 for the next block (245-196)
-2. 49*80%=**39.2** -> distributed according to shares, leaving 9.8 for the next block (49-39.2)
-2. 9.8*80%=**7.84** .... and so on until all Burst is allocated.
+The remaining **631.5** (1263-6315) Burst are handled in the same way. The distribution is proportional to the deadline for each miner for the historic blocks. **These are the historic shares**. The 50-50 split continues for each historic block, until all remaining Burst has been allocated.
+1. 631.5*50%=**315.75** -> distributed according to shares, leaving 315.75 for the next block (631.5-157.875)
+2. 315.75*50%=**157.875** -> distributed according to shares, leaving 157.875 for the next block (315.75-157.875)
+3. 157.875*50%=**78.9375** .... and so on until all Burst is allocated.
 
-Really, after 5 history blocks, the allocation is very small, and hardly worth considering.
+Really, after 10 history blocks, the allocation is very small, and hardly worth considering.
 
 
