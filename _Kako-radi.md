@@ -3,7 +3,7 @@
 * Momentalna isplata za 150 i više Burst-a.
 * Taksa Pool-a je 2%
 * Taksa po transakciji je 0.5% (ili minimum 1 burst definisano mrežom)
-* Podela rešenog bloka je 80-20 (80% na akcije u trenutnoj rundi, 20% na istorijske akcije) (pogledajte: [kako se deli nagrada](https://github.com/BurstRO/pool.burstcoin.ro/wiki/How-reward-is-split_srb))
+* Podela rešenog bloka je 50-50 (50% na akcije u trenutnoj rundi, 50% na istorijske akcije) (pogledajte: [kako se deli nagrada](https://github.com/BurstRO/pool.burstcoin.ro/wiki/How-reward-is-split_srb))
 
 # Akcije (Shares)
 Vrednost kranjeg roka kog je rudar poslao se konvertuje u vrednost akcija koristeći sledeću jednačinu:
