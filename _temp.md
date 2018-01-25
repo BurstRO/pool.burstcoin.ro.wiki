@@ -16,5 +16,18 @@ So the final setting that we decided to stay on for now is 80-20 which is good f
 
 
 
+## Ovaj pool je u 80-20 režimu. Zar ovo ne ide na štetu malih rudara?
+U prošlosti, mnogo rudara je pitalo, "Rešio sam blok, zašto nisam dobio ništa osim par Bursta na čekanju?". Ovo je bilo pitanje koje se ponavljalo skoro svakih 10 blokova sa 50-50 raspodelom.
 
+Urađeno je istraživanje kako bi se utvrdio najbolji odnos a cilj je bio da se rudar koji reši blok odmah isplati.
+
+Prvo smo probali 60-40, i samo su veliki rudari odmah bili isplaćivani.
+
+Zatim smo probali 70-30 gde su i srednji rudari počeli da dobijaju ponešto od isplata.
+
+Ali se najbolje pokazao odnos 80-20, gde su i mali rudari (10-30TB) bili odmah isplaćivani po rešavanju bloka.
+
+Takođe je testiran i 90-10 sistem ali sa jako lošim rezultatima.
+
+Na kraju je odlučeno da se ostane na 80-20 koji je dobar za sve, i pomaže da pool ostane na drugom mestu u svetu, sa najboljom isplatom za sve rudare u odnosu na ostale pool-ove.
 
