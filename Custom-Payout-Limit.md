@@ -8,3 +8,4 @@ To see the change on the http://pool.burstcoin.ro/paylimit.json will take minim 
 Note:<br>
 * Custom Payout Limit will override the defaults of the pool.
 * As soon you setup that limit it can't be unset but it can be edited by sending a new payout limit message.
+* Custom Limit can be between 5 and 5000 BURST.
