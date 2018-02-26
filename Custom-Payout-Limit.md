@@ -4,3 +4,5 @@ That will setup your payment limit to 123 burst.<br>
 To check your payment limit set check here http://pool.burstcoin.ro/paylimit.json <br>
 Pool will now make payments every hour.<br>
 To see the change on the http://pool.burstcoin.ro/paylimit.json will take minim 1 confirmation on the block chain.<br>
+
+Note: Custom Payout Limit will override the defaults of the pool. As soon you setup that limit it can't be unset. 
