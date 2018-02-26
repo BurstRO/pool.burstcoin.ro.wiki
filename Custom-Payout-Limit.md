@@ -12,3 +12,5 @@ Note:<br>
 
 Payout every hour on first block hit - minim 50 Burst or your Custom Limit.
 
+![](https://cdn.discordapp.com/attachments/324092664813191170/417662973507797003/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/324092664813191170/417663194648281089/unknown.png)
