@@ -10,7 +10,7 @@ Note:<br>
 * As soon you setup that limit it can't be unset but it can be edited by sending a new payout limit message.
 * Custom Limit can be between 5 and 5000 BURST.
 
-Payout every hour on first block hit - minim 50 Burst or your Custom Limit.
+Payout every hour on first block hit - minim 100 Burst or your Custom Limit.
 
 ![](https://cdn.discordapp.com/attachments/324092664813191170/417662973507797003/unknown.png)<br>
 ![](https://cdn.discordapp.com/attachments/324092664813191170/417663194648281089/unknown.png)
