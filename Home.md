@@ -5,7 +5,8 @@ Thank you for choosing us for your pool! You will find that we are a very active
 The pool is DDOS protected by Cloudflare, so we can be even more confident of our up-time. Furthermore, our pool owner and administrator, Shadow, is very active in [Discord](https://discord.gg/aKbdwJ9) so in the event of any problem, there is always someone on hand to assist.
 
 ## Pool tools
-* Main pool page: [http://pool.burstcoin.ro/](http://pool.burstcoin.ro/)
+* Main pool page: [https://pool.burstcoin.ro/](https://pool.burstcoin.ro/)
+* Secondary pool page: [https://0-100pool.burstcoin.ro/](https://0-100pool.burstcoin.ro/)
 * Explorer: [http://explore.burstcoin.ro/](http://explore.burstcoin.ro/)
 * Winners: [http://explore.burstcoin.ro/winners](http://explore.burstcoin.ro/winners)
 * Calculators: [http://explore.burstcoin.ro/calculators](http://explore.burstcoin.ro/calculators)
