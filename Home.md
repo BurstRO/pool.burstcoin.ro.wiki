@@ -3,7 +3,7 @@ Thank you for choosing us for your pool! You will find that we are a very active
 
 ## This is kinda old but still can help you
 
-[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=kZS0hQRITCs "Everything Is AWESOME")
+[![Everything Is AWESOME](https://cdn.discordapp.com/attachments/324092664813191170/375389343008948224/pool_doodle.jpg)](https://www.youtube.com/watch?v=kZS0hQRITCs "Everything Is AWESOME")
 
 
 ## About the pool
