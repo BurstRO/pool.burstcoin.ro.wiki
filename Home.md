@@ -1,6 +1,10 @@
 # Welcome to the pool.burstcoin.ro wiki!
 Thank you for choosing us for your pool! You will find that we are a very active community on [Discord](https://discord.gg/aKbdwJ9) with many people chatting and helping each other 24/7! You are certain to be made to feel welcome!
 
+## This is kinda old but still can help you
+
+[https://www.youtube.com/watch?v=kZS0hQRITCs](https://www.youtube.com/watch?v=kZS0hQRITCs)
+
 ## About the pool
 The pool is DDOS protected by Cloudflare, so we can be even more confident of our up-time. Furthermore, our pool owner and administrator, Shadow, is very active in [Discord](https://discord.gg/aKbdwJ9) so in the event of any problem, there is always someone on hand to assist.
 
