@@ -36,6 +36,5 @@ Now that we have some plots, we need to begin mining!
 ### Configuring the miner to mine for the pool
 Even though our account has the reward recipient set for the pool, we need to make sure that the miner is sending the deadlines to the correct place, and is also able to find the plot files.
 
-Pay attention to the hostnames (pool.burstcoin.ro) and ports (8080), and also note that your Windows paths require double \\ (\ is an escape character). 
 
 Once this is configured, you can start the miner.
