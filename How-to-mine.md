@@ -39,18 +39,3 @@ Even though our account has the reward recipient set for the pool, we need to ma
 Pay attention to the hostnames (pool.burstcoin.ro) and ports (8080), and also note that your Windows paths require double \\ (\ is an escape character). 
 
 Once this is configured, you can start the miner.
-
-You should see the correct pool address in light blue, and also a listing of the plot file directories:
-![https://i.imgur.com/MJlUAeD.png](https://i.imgur.com/MJlUAeD.png)
-
-When you get new blocks and the miner mines them, you should check for some text like this:
-![https://i.imgur.com/APhzvFT.png](https://i.imgur.com/APhzvFT.png)
-
-Here the dark green means the miner has found a deadline.
-Blue means it has sent the deadline to the pool.
-Light green means that the deadline has been confirmed by the pool.
-
-Here care must be taken to ensure that the URLs are correct (**http://pool.burstcoin.ro:8080**) for **miningInfo** and **submission**, and also note that your Windows paths require double \\ (\ is an escape character).
-
-Once this is configured, you can start the miner.
-
